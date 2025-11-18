@@ -1,0 +1,28 @@
+# FastAPI 및 웹 서버
+fastapi==0.115.0
+uvicorn[standard]==0.32.0
+pydantic==2.9.2
+python-multipart==0.0.12
+
+# LangChain 및 LangGraph
+langchain==0.3.7
+langchain-openai==0.2.6
+langchain-community==0.3.5
+langchain-core==0.3.15
+langchain-huggingface==0.1.2
+langgraph==0.2.45
+
+# OpenAI
+openai==1.54.4
+
+# Vector Database (ChromaDB)
+chromadb==0.5.20
+sentence-transformers==3.2.1
+
+# HuggingFace
+huggingface-hub==0.26.2
+transformers==4.46.2
+torch==2.5.1
+
+# 유틸리티
+python-dotenv==1.0.1
