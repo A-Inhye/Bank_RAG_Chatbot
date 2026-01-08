@@ -7,7 +7,7 @@ load_dotenv()
 OPENAI_API_KEY = os.getenv("OPENAI_API_KEY")
 if not OPENAI_API_KEY:
     raise ValueError(
-        "⚠️ OPENAI_API_KEY가 설정되지 않았습니다.\n"
+        "OPENAI_API_KEY가 설정되지 않았습니다.\n"
         ".env 파일을 생성하고 API 키를 입력하세요.\n"
         "예시: .env.example 파일을 참고하세요."
     )
@@ -26,3 +26,4 @@ EMB_ENCODE_KWARGS = {"normalize_embeddings": True}
 SEARCH_K = int(os.getenv("SEARCH_K", "5"))
 HOST = os.getenv("HOST", "0.0.0.0")
 PORT = int(os.getenv("PORT", "8000"))
+
